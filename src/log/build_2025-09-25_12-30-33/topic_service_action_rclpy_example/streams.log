@@ -1,0 +1,29 @@
+[0.844s] Invoking command in '/home/mm/robot_ws/src/build/topic_service_action_rclpy_example': PYTHONPATH=/home/mm/robot_ws/src/build/topic_service_action_rclpy_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mm/robot_ws/src/install/topic_service_action_rclpy_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mm/robot_ws/src/build/topic_service_action_rclpy_example/build --no-deps symlink_data
+[1.105s] running develop
+[1.254s] running egg_info
+[1.255s] creating topic_service_action_rclpy_example.egg-info
+[1.256s] writing topic_service_action_rclpy_example.egg-info/PKG-INFO
+[1.257s] writing dependency_links to topic_service_action_rclpy_example.egg-info/dependency_links.txt
+[1.259s] writing entry points to topic_service_action_rclpy_example.egg-info/entry_points.txt
+[1.259s] writing requirements to topic_service_action_rclpy_example.egg-info/requires.txt
+[1.260s] writing top-level names to topic_service_action_rclpy_example.egg-info/top_level.txt
+[1.260s] writing manifest file 'topic_service_action_rclpy_example.egg-info/SOURCES.txt'
+[1.260s] reading manifest file 'topic_service_action_rclpy_example.egg-info/SOURCES.txt'
+[1.261s] writing manifest file 'topic_service_action_rclpy_example.egg-info/SOURCES.txt'
+[1.263s] running build_ext
+[1.263s] Creating /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/lib/python3.10/site-packages/topic-service-action-rclpy-example.egg-link (link to .)
+[1.264s] Installing argument script to /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/lib/topic_service_action_rclpy_example
+[1.264s] Installing sunscriber script to /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/lib/topic_service_action_rclpy_example
+[1.264s] 
+[1.264s] Installed /home/mm/robot_ws/src/build/topic_service_action_rclpy_example
+[1.267s] running symlink_data
+[1.267s] creating /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/share
+[1.268s] creating /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/share/ament_index
+[1.268s] creating /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/share/ament_index/resource_index
+[1.268s] creating /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/share/ament_index/resource_index/packages
+[1.268s] symbolically linking /home/mm/robot_ws/src/build/topic_service_action_rclpy_example/resource/topic_service_action_rclpy_example -> /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/share/ament_index/resource_index/packages
+[1.268s] creating /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/share/topic_service_action_rclpy_example
+[1.268s] symbolically linking /home/mm/robot_ws/src/build/topic_service_action_rclpy_example/package.xml -> /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/share/topic_service_action_rclpy_example
+[1.268s] creating /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/share/topic_service_action_rclpy_example/launch
+[1.268s] creating /home/mm/robot_ws/src/install/topic_service_action_rclpy_example/share/topic_service_action_rclpy_example/param
+[1.290s] Invoked command in '/home/mm/robot_ws/src/build/topic_service_action_rclpy_example' returned '0': PYTHONPATH=/home/mm/robot_ws/src/build/topic_service_action_rclpy_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mm/robot_ws/src/install/topic_service_action_rclpy_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mm/robot_ws/src/build/topic_service_action_rclpy_example/build --no-deps symlink_data

@@ -1,0 +1,25 @@
+[1.145s] Invoking command in '/home/mm/robot_ws/src/build/my_time_roy_pkg': PYTHONPATH=/home/mm/robot_ws/src/build/my_time_roy_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mm/robot_ws/src/install/my_time_roy_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mm/robot_ws/src/build/my_time_roy_pkg/build --no-deps symlink_data
+[1.558s] running develop
+[1.860s] running egg_info
+[1.860s] creating my_time_roy_pkg.egg-info
+[1.860s] writing my_time_roy_pkg.egg-info/PKG-INFO
+[1.860s] writing dependency_links to my_time_roy_pkg.egg-info/dependency_links.txt
+[1.860s] writing entry points to my_time_roy_pkg.egg-info/entry_points.txt
+[1.865s] writing requirements to my_time_roy_pkg.egg-info/requires.txt
+[1.865s] writing top-level names to my_time_roy_pkg.egg-info/top_level.txt
+[1.865s] writing manifest file 'my_time_roy_pkg.egg-info/SOURCES.txt'
+[1.869s] reading manifest file 'my_time_roy_pkg.egg-info/SOURCES.txt'
+[1.870s] writing manifest file 'my_time_roy_pkg.egg-info/SOURCES.txt'
+[1.873s] running build_ext
+[1.873s] Creating /home/mm/robot_ws/src/install/my_time_roy_pkg/lib/python3.10/site-packages/my-time-roy-pkg.egg-link (link to .)
+[1.875s] Installing real_time_pub script to /home/mm/robot_ws/src/install/my_time_roy_pkg/lib/my_time_roy_pkg
+[1.876s] Installing real_time_sub script to /home/mm/robot_ws/src/install/my_time_roy_pkg/lib/my_time_roy_pkg
+[1.876s] 
+[1.877s] Installed /home/mm/robot_ws/src/build/my_time_roy_pkg
+[1.877s] running symlink_data
+[1.878s] creating /home/mm/robot_ws/src/install/my_time_roy_pkg/share/ament_index
+[1.878s] creating /home/mm/robot_ws/src/install/my_time_roy_pkg/share/ament_index/resource_index
+[1.883s] creating /home/mm/robot_ws/src/install/my_time_roy_pkg/share/ament_index/resource_index/packages
+[1.883s] symbolically linking /home/mm/robot_ws/src/build/my_time_roy_pkg/resource/my_time_roy_pkg -> /home/mm/robot_ws/src/install/my_time_roy_pkg/share/ament_index/resource_index/packages
+[1.884s] symbolically linking /home/mm/robot_ws/src/build/my_time_roy_pkg/package.xml -> /home/mm/robot_ws/src/install/my_time_roy_pkg/share/my_time_roy_pkg
+[1.940s] Invoked command in '/home/mm/robot_ws/src/build/my_time_roy_pkg' returned '0': PYTHONPATH=/home/mm/robot_ws/src/build/my_time_roy_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mm/robot_ws/src/install/my_time_roy_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mm/robot_ws/src/build/my_time_roy_pkg/build --no-deps symlink_data

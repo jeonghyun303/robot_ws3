@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating my_time_roy_pkg.egg-info
+writing my_time_roy_pkg.egg-info/PKG-INFO
+writing dependency_links to my_time_roy_pkg.egg-info/dependency_links.txt
+writing entry points to my_time_roy_pkg.egg-info/entry_points.txt
+writing requirements to my_time_roy_pkg.egg-info/requires.txt
+writing top-level names to my_time_roy_pkg.egg-info/top_level.txt
+writing manifest file 'my_time_roy_pkg.egg-info/SOURCES.txt'
+reading manifest file 'my_time_roy_pkg.egg-info/SOURCES.txt'
+writing manifest file 'my_time_roy_pkg.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/mm/robot_ws/src/install/my_time_roy_pkg/lib/python3.10/site-packages/my-time-roy-pkg.egg-link (link to .)
+Installing real_time_pub script to /home/mm/robot_ws/src/install/my_time_roy_pkg/lib/my_time_roy_pkg
+Installing real_time_sub script to /home/mm/robot_ws/src/install/my_time_roy_pkg/lib/my_time_roy_pkg
+
+Installed /home/mm/robot_ws/src/build/my_time_roy_pkg
+running symlink_data
+creating /home/mm/robot_ws/src/install/my_time_roy_pkg/share/ament_index
+creating /home/mm/robot_ws/src/install/my_time_roy_pkg/share/ament_index/resource_index
+creating /home/mm/robot_ws/src/install/my_time_roy_pkg/share/ament_index/resource_index/packages
+symbolically linking /home/mm/robot_ws/src/build/my_time_roy_pkg/resource/my_time_roy_pkg -> /home/mm/robot_ws/src/install/my_time_roy_pkg/share/ament_index/resource_index/packages
+symbolically linking /home/mm/robot_ws/src/build/my_time_roy_pkg/package.xml -> /home/mm/robot_ws/src/install/my_time_roy_pkg/share/my_time_roy_pkg

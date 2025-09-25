@@ -1,0 +1,1 @@
+/home/mm/robot_ws/src/build/my_first_package_msgs/rosidl_generator_py/my_first_package_msgs/action/__init__.py

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "msg_srv_action_interface_example__py",
+		"source" : "/home/mm/robot_ws/src/build/msg_srv_action_interface_example/msg_srv_action_interface_example__py"
+	}
+}

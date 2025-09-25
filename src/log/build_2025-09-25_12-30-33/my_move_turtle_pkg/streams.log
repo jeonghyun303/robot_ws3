@@ -1,0 +1,30 @@
+[1.218s] Invoking command in '/home/mm/robot_ws/src/build/my_move_turtle_pkg': PYTHONPATH=/home/mm/robot_ws/src/build/my_move_turtle_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mm/robot_ws/src/install/my_move_turtle_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mm/robot_ws/src/build/my_move_turtle_pkg/build --no-deps symlink_data
+[1.651s] running develop
+[1.977s] running egg_info
+[1.977s] creating my_move_turtle_pkg.egg-info
+[1.977s] writing my_move_turtle_pkg.egg-info/PKG-INFO
+[1.977s] writing dependency_links to my_move_turtle_pkg.egg-info/dependency_links.txt
+[1.977s] writing entry points to my_move_turtle_pkg.egg-info/entry_points.txt
+[1.977s] writing requirements to my_move_turtle_pkg.egg-info/requires.txt
+[1.977s] writing top-level names to my_move_turtle_pkg.egg-info/top_level.txt
+[1.977s] writing manifest file 'my_move_turtle_pkg.egg-info/SOURCES.txt'
+[1.977s] reading manifest file 'my_move_turtle_pkg.egg-info/SOURCES.txt'
+[1.978s] writing manifest file 'my_move_turtle_pkg.egg-info/SOURCES.txt'
+[1.979s] running build_ext
+[1.979s] Creating /home/mm/robot_ws/src/install/my_move_turtle_pkg/lib/python3.10/site-packages/my-move-turtle-pkg.egg-link (link to .)
+[1.981s] Installing dist_turtle_action_server script to /home/mm/robot_ws/src/install/my_move_turtle_pkg/lib/my_move_turtle_pkg
+[1.982s] Installing move_turtle_pub script to /home/mm/robot_ws/src/install/my_move_turtle_pkg/lib/my_move_turtle_pkg
+[1.982s] Installing my_multi_thread script to /home/mm/robot_ws/src/install/my_move_turtle_pkg/lib/my_move_turtle_pkg
+[1.982s] Installing my_service_server script to /home/mm/robot_ws/src/install/my_move_turtle_pkg/lib/my_move_turtle_pkg
+[1.982s] Installing turtle_cmd_and_pose script to /home/mm/robot_ws/src/install/my_move_turtle_pkg/lib/my_move_turtle_pkg
+[1.982s] 
+[1.982s] Installed /home/mm/robot_ws/src/build/my_move_turtle_pkg
+[1.982s] running symlink_data
+[1.982s] creating /home/mm/robot_ws/src/install/my_move_turtle_pkg/share/ament_index
+[1.982s] creating /home/mm/robot_ws/src/install/my_move_turtle_pkg/share/ament_index/resource_index
+[1.982s] creating /home/mm/robot_ws/src/install/my_move_turtle_pkg/share/ament_index/resource_index/packages
+[1.982s] symbolically linking /home/mm/robot_ws/src/build/my_move_turtle_pkg/resource/my_move_turtle_pkg -> /home/mm/robot_ws/src/install/my_move_turtle_pkg/share/ament_index/resource_index/packages
+[1.982s] symbolically linking /home/mm/robot_ws/src/build/my_move_turtle_pkg/package.xml -> /home/mm/robot_ws/src/install/my_move_turtle_pkg/share/my_move_turtle_pkg
+[1.982s] creating /home/mm/robot_ws/src/install/my_move_turtle_pkg/share/my_move_turtle_pkg/launch
+[1.982s] symbolically linking /home/mm/robot_ws/src/build/my_move_turtle_pkg/launch/turtlesim_and_teleop.launch.py -> /home/mm/robot_ws/src/install/my_move_turtle_pkg/share/my_move_turtle_pkg/launch
+[2.003s] Invoked command in '/home/mm/robot_ws/src/build/my_move_turtle_pkg' returned '0': PYTHONPATH=/home/mm/robot_ws/src/build/my_move_turtle_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mm/robot_ws/src/install/my_move_turtle_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mm/robot_ws/src/build/my_move_turtle_pkg/build --no-deps symlink_data

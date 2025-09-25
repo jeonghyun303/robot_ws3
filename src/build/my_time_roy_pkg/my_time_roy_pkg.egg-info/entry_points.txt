@@ -1,0 +1,4 @@
+[console_scripts]
+real_time_pub = my_time_roy_pkg.real_time_pub:main
+real_time_sub = my_time_roy_pkg.real_time_sub:main
+
